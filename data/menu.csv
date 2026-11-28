@@ -1,0 +1,16 @@
+item_id,item_name,category,target_prep_minutes,unit_price
+M001,Veg Burger,Fast Food,8,149
+M002,Paneer Burger,Fast Food,12,199
+M003,Margherita Pizza,Pizza,18,299
+M004,Farmhouse Pizza,Pizza,22,399
+M005,White Sauce Pasta,Pasta,16,279
+M006,Red Sauce Pasta,Pasta,15,259
+M007,Grilled Sandwich,Snacks,7,129
+M008,French Fries,Sides,6,99
+M009,Cold Coffee,Beverages,5,119
+M010,Masala Chai,Beverages,4,49
+M011,Paneer Wrap,Fast Food,11,189
+M012,Veg Biryani,Main Course,20,249
+M013,Brownie,Dessert,9,109
+M014,Lemon Soda,Beverages,4,79
+M015,Cheese Garlic Bread,Sides,10,159
